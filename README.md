@@ -7,7 +7,7 @@ Outils et expérimentations de WhiteDileckNoise.
 | Outil | Usage |
 | --- | --- |
 | [Trame](https://github.com/WhiteDileckNoise/trame) | Composer, présenter et exporter des cours et des documentations visuelles. |
-| Atlas — documentation en préparation | Construire des cartographies et des cartes mentales. |
+| [Atlas](https://github.com/WhiteDileckNoise/atlas) | Construire des cartographies et des cartes mentales. |
 
 ## Expérimentations
 
