@@ -1,6 +1,6 @@
 # Software
 
-Outils et expérimentations de WhiteDileckNoise.
+Outils et expérimentations
 
 ## Outils
 
